@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Scribe Portal | Inclusive Writing Support</title>
+  <link rel="preconnect" href="https://fonts.cdnfonts.com">
+  <link href="https://fonts.cdnfonts.com/css/opendyslexic" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Scribe Portal home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <strong>Scribe Portal</strong>
+          <small>CAPS, CHRIST University</small>
+        </span>
+      </a>
+
+      <div class="topbar-actions" role="group" aria-label="Accessibility controls">
+        <button class="chip-button settings-button" type="button" id="accessibilityToggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="accessibilityPanel">
+          <span aria-hidden="true">&#9881;</span>
+          <span class="mode-label">Accessibility</span>
+        </button>
+        <a class="primary-button" href="#request">Request a scribe</a>
+      </div>
+    </nav>
+    <div class="accessibility-panel" id="accessibilityPanel" hidden role="dialog" aria-label="Accessibility settings">
+      <div class="settings-group" aria-label="Text size">
+        <p class="settings-label">Text size</p>
+        <div class="segmented-control" role="group" aria-label="Text size options">
+          <button type="button" class="seg-btn" data-text-size="default" aria-pressed="true">A</button>
+          <button type="button" class="seg-btn" data-text-size="large" aria-pressed="false">A+</button>
+          <button type="button" class="seg-btn" data-text-size="largest" aria-pressed="false">A++</button>
+        </div>
+      </div>
+      <div class="settings-group" aria-label="Font style">
+        <p class="settings-label">Font style</p>
+        <div class="segmented-control" role="group" aria-label="Font style options">
+          <button type="button" class="seg-btn" data-font-style="default" aria-pressed="true">Default</button>
+          <button type="button" class="seg-btn" data-font-style="dyslexic" aria-pressed="false">Dyslexia</button>
+        </div>
+      </div>
+      <div class="settings-group" aria-label="Theme">
+        <p class="settings-label">Theme</p>
+        <div class="segmented-control" role="group" aria-label="Theme options">
+          <button type="button" class="seg-btn" data-theme-mode="light" aria-pressed="true">Light</button>
+          <button type="button" class="seg-btn" data-theme-mode="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <div class="settings-group" aria-label="Contrast">
+        <p class="settings-label">Contrast</p>
+        <div class="segmented-control" role="group" aria-label="Contrast options">
+          <button type="button" class="seg-btn" data-contrast-mode="normal" aria-pressed="true">Comfort</button>
+          <button type="button" class="seg-btn" data-contrast-mode="high" aria-pressed="false">High contrast</button>
+        </div>
+      </div>
+      <div class="settings-group" aria-label="Motion">
+        <p class="settings-label">Motion</p>
+        <div class="segmented-control" role="group" aria-label="Motion options">
+          <button type="button" class="seg-btn" data-motion-mode="normal" aria-pressed="true">Standard</button>
+          <button type="button" class="seg-btn" data-motion-mode="reduced" aria-pressed="false">Reduced</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Disability-first writing support</p>
+        <h1 id="hero-title">Need a scribe? We connect you to a volunteer.</h1>
+        <p class="hero-lede">For exams, assignments, and note-taking.</p>
+
+        <div class="use-strip" aria-label="Who this portal helps">
+          <span>Students who need writing help</span>
+          <span>Volunteers who can assist</span>
+          <span>Fast, private matching</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="primary-button" href="#request">Start a request</a>
+          <a class="secondary-button" href="#how-it-works">See how it works</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-labelledby="support-title">
+        <h2 id="support-title">How it helps</h2>
+        <dl class="metrics" aria-label="Portal metrics">
+          <div>
+            <dt>Request help</dt>
+            <dd>1 form</dd>
+          </div>
+          <div>
+            <dt>Get matched</dt>
+            <dd>Fast</dd>
+          </div>
+          <div>
+            <dt>Support type</dt>
+            <dd>Writing</dd>
+          </div>
+        </dl>
+        <p class="panel-note">Private, accessible, and easy to use.</p>
+      </aside>
+    </section>
+
+    <section class="content-block accessibility-block" aria-labelledby="access-title">
+      <div class="access-grid">
+        <article class="access-card">
+          <p class="section-kicker">Accessibility first</p>
+          <h2 id="access-title">Built for students who need support</h2>
+          <p class="access-text">Clear text, strong contrast, keyboard navigation, and screen-reader friendly structure.</p>
+        </article>
+        <article class="access-card access-card-alt">
+          <h3>What you can do here</h3>
+          <ul class="access-list" aria-label="Portal uses">
+            <li>Request a scribe for exams or assignments</li>
+            <li>Tell us your accessibility needs</li>
+            <li>Get matched with a volunteer</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-block" id="how-it-works" aria-labelledby="how-title">
+      <div class="section-heading">
+        <p class="section-kicker">Simple workflow</p>
+        <h2 id="how-title">How the portal works</h2>
+      </div>
+
+      <div class="step-grid">
+        <article class="step-card">
+          <span class="step-number" aria-hidden="true">1</span>
+          <h3>Tell us what you need</h3>
+          <p>Use the form to share the class, date, and access details.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number" aria-hidden="true">2</span>
+          <h3>We review your request</h3>
+          <p>We check the subject, timing, and support needs.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number" aria-hidden="true">3</span>
+          <h3>Get matched</h3>
+          <p>You receive a confirmation with the volunteer and schedule.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-block alt" id="request-steps" aria-labelledby="request-steps-title">
+      <div class="section-heading">
+        <p class="section-kicker">Before you submit</p>
+        <h2 id="request-steps-title">What to prepare</h2>
+      </div>
+
+      <div class="volunteer-grid workflow-grid">
+        <article class="profile-card">
+          <header class="profile-header">
+            <div class="avatar" aria-hidden="true">1</div>
+            <div>
+              <h3>Your class details</h3>
+              <p>Subject, exam, or assignment</p>
+            </div>
+          </header>
+          <p class="status available"><span aria-hidden="true"></span>Keep it brief and clear</p>
+        </article>
+
+        <article class="profile-card">
+          <header class="profile-header">
+            <div class="avatar" aria-hidden="true">2</div>
+            <div>
+              <h3>Your access needs</h3>
+              <p>Anything that helps us support you</p>
+            </div>
+          </header>
+          <p class="status available"><span aria-hidden="true"></span>Optional but useful</p>
+        </article>
+
+        <article class="profile-card">
+          <header class="profile-header">
+            <div class="avatar" aria-hidden="true">3</div>
+            <div>
+              <h3>Match and confirm</h3>
+              <p>We reply with a volunteer</p>
+            </div>
+          </header>
+          <p class="status limited"><span aria-hidden="true"></span>Simple confirmation</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-block" id="request" aria-labelledby="request-title">
+      <div class="section-heading">
+        <p class="section-kicker">Request support</p>
+        <h2 id="request-title">Tell us a little about your exam and we'll find the right person for you.</h2>
+      </div>
+
+      <form class="request-form" id="scribeForm" novalidate>
+        <ol class="form-progress" aria-label="Request form progress">
+          <li>
+            <span aria-hidden="true">&#9312;</span>
+            <strong>Your details</strong>
+          </li>
+          <li>
+            <span aria-hidden="true">&#9313;</span>
+            <strong>Exam info</strong>
+          </li>
+          <li>
+            <span aria-hidden="true">&#9314;</span>
+            <strong>Confirm</strong>
+          </li>
+        </ol>
+
+        <fieldset class="form-section">
+          <legend>Your details</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your full name" aria-describedby="name-error">
+              <p class="field-error" id="name-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@university.edu" aria-describedby="email-error">
+              <p class="field-error" id="email-error"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend>Exam info</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="subject">Subject or paper <span aria-hidden="true">*</span></label>
+              <input id="subject" name="subject" type="text" required placeholder="Example: Organic Chemistry" aria-describedby="subject-error">
+              <p class="field-error" id="subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="date">Exam date <span aria-hidden="true">*</span></label>
+              <div class="date-control">
+                <input id="date" name="date" type="date" required aria-describedby="date-hint date-error">
+                <button class="calendar-button" type="button" id="openCalendar" aria-label="Open exam date calendar">Calendar</button>
+              </div>
+              <p class="helper-text" id="date-hint">Choose today or any upcoming date.</p>
+              <p class="field-error" id="date-error"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="need">Accessibility needs <span aria-hidden="true">*</span></label>
+            <select id="need" name="need" required aria-describedby="need-error">
+              <option value="">Choose one</option>
+              <option value="visual">Visual impairment support</option>
+              <option value="motor">Motor impairment support</option>
+              <option value="dyslexia">Dyslexia or reading support</option>
+              <option value="other">Other accommodation</option>
+            </select>
+            <p class="field-error" id="need-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="notes">Additional notes</label>
+            <textarea id="notes" name="notes" rows="5" maxlength="500" placeholder="Preferred pace, format, access details, or anything else we should know." aria-describedby="notes-hint notes-error"></textarea>
+            <p class="helper-text" id="notes-hint">Optional. Maximum 500 characters. All details are treated confidentially.</p>
+            <p class="field-error" id="notes-error"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend>Confirm</legend>
+          <p class="privacy-note">Your information is only shared with your matched scribe and CAPS staff. Never stored beyond your session.</p>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          <div class="form-actions">
+            <button class="primary-button" type="submit">Submit request</button>
+            <p class="helper-text">We'll confirm your request right away after you submit.</p>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <section class="content-block alt" id="scribes" aria-labelledby="scribes-title">
+      <div class="section-heading">
+        <p class="section-kicker">Available support</p>
+        <h2 id="scribes-title">Meet the people who may support you</h2>
+      </div>
+
+      <div class="volunteer-grid" id="scribeList" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-title">Scribe Portal</p>
+        <p class="footer-copy">&copy; 2026 CAPS, CHRIST University. Built for private, accessible writing support.</p>
+      </div>
+      <nav aria-label="Footer links">
+        <a href="#home">Top</a>
+        <a href="#request">Request</a>
+        <a href="#request-steps">Workflow</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="confirmationModal" hidden>
+    <section class="confirmation-dialog" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle" aria-describedby="confirmationMessage">
+      <button class="modal-close" type="button" id="modalClose" aria-label="Close confirmation">&times;</button>
+      <div class="confirmation-icon" aria-hidden="true">&#10003;</div>
+      <h2 id="confirmationTitle">Request received, <span id="confirmationName">there</span>!</h2>
+      <p id="confirmationMessage">We'll match you within 24 hours.</p>
+      <p class="confirmation-email">Check your email at <strong id="confirmationEmail"></strong>.</p>
+      <button class="primary-button" type="button" id="modalDone">Done</button>
+    </section>
+  </div>
+
+  <div class="sr-live" id="liveRegion" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
